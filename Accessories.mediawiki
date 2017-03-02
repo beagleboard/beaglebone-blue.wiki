@@ -1,0 +1,26 @@
+= Recommended Accessories =
+== Chassis with geared DC motors ==
+* Pololu Romi Chassis
+** Wheel encoders
+** Chassis - Black
+== Cable assemblies and sub-assemblies ==
+=== UART, I2C, CAN, Quadrature encoders, PWR - 4-wire JST-SH ===
+=== SPI, GPIO, ADC - 6-wire JST-SH ===
+=== Motors - 2-wire JST-ZH ===
+* wires
+* receptacle
+=== DSM - 3-wire JST-ZH ===
+=== microUSB - standard ===
+== Batteries - 2S1P LiPo with 3-wire JST-XH charge connection ==
+== Power supplies - 12V with 5.5mm/2.1mm center positive ==
+== Motors ==
+=== Servo motors - 6V DC ===
+=== DC motors - 6V, typically geared ===
+== GPS ==
+* Adafruit Ultimate GPS breakout
+== Replacement antennas ==
+== USB cameras ==
+* Logitech C270
+* Logitech C920
+== SPI TFT displays ==
+* Adafruit 2.4" LCD breakout
