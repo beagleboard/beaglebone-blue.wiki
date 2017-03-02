@@ -1,41 +1,48 @@
 = Chassis and kits =
-* Pololu Romi Chassis with geared motors
-** Wheel encoders
-** Chassis - Black
+* [https://www.pololu.com/category/202/romi-chassis-and-accessories Pololu Romi Chassis with geared motors]
+** [https://www.pololu.com/product/3542 Wheel encoders]
+** [https://www.pololu.com/product/3500 Chassis - Black]
 = Cases =
 = Cable assemblies and sub-assemblies =
 == UART, I2C, CAN, Quadrature encoders, PWR ==
 4-wire JST-SH
+* https://www.sparkfun.com/products/10359
 == SPI, GPIO, ADC ==
 6-wire JST-SH
+* https://www.sparkfun.com/products/10361
 == Motors ==
 2-wire JST-ZH
-* wires
-* receptacle
+* [http://www.digikey.com/product-detail/en/jst-sales-america-inc/ASZHSZH28K152/455-3079-ND/6009455 wires]
+* [http://www.digikey.com/product-detail/en/jst-sales-america-inc/ZHR-2/455-1366-ND/566476 receptacle]
 == DSM ==
 3-wire JST-ZH
+* https://www.pololu.com/product/2411
 == microUSB ==
 standard
 = Batteries =
 2S1P LiPo with 3-wire JST-XH charge connection
+* https://hobbyking.com/en_us/turnigy-1000mah-2s-20c-lipo-pack.html
 = Power supplies =
 12V with 5.5mm/2.1mm center positive
+* [http://www.jameco.com/z/TR9CE4100LCP-A-Globtek-50W-12V-4-16A-AC-to-DC-Regulated-Switching-Wall-Adapter_2229247.html?CID=GOOG&gclid=CL-2js2-n9ICFQQdaQodMgsLMA supply] and [http://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?search_type=jamecoall&catalogId=10001&freeText=38050&langId=-1&productId=38050&storeId=10001&ddkey=http:StoreCatalogDrillDownView power cord]
 = Motors =
 == Servo motors ==
 6V DC
+* http://www.digikey.com/product-detail/en/900-00005/900-00005-ND/361277?WT.mc_id=IQ_7595_G_pla361277&wt.srch=1&wt.medium=cpc&WT.srch=1&gclid=CJz-qdC9n9ICFRO4wAodOjYLuQ
 == DC motors ==
 6V, typically geared
 = Radio remotes =
 = GPS =
-* Adafruit Ultimate GPS breakout
+* [https://www.adafruit.com/product/746 Adafruit Ultimate GPS breakout]
 = Replacement antennas =
+* http://www.digikey.com/product-detail/en/anaren/66089-2406/1173-1024-ND/3069146
 = USB devices =
 == USB cameras ==
 * Logitech C270
 * Logitech C920
 = SPI devices =
 == SPI TFT displays ==
-* Adafruit 2.4" LCD breakout
+* [https://www.adafruit.com/products/2478 Adafruit 2.4" LCD breakout]
 = I2C devices =
 = UART devices =
 = Bluetooth devices =
