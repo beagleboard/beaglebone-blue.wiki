@@ -1,4 +1,4 @@
-= Chassis =
+= Chassis and kits =
 * Pololu Romi Chassis with geared motors
 ** Wheel encoders
 ** Chassis - Black
