@@ -13,7 +13,7 @@
 * receptacle
 == DSM ==
 3-wire JST-ZH
-== microUSB =
+== microUSB ==
 standard
 = Batteries =
 2S1P LiPo with 3-wire JST-XH charge connection
