@@ -2,6 +2,7 @@
 * Pololu Romi Chassis with geared motors
 ** Wheel encoders
 ** Chassis - Black
+= Cases =
 = Cable assemblies and sub-assemblies =
 == UART, I2C, CAN, Quadrature encoders, PWR ==
 4-wire JST-SH
