@@ -2,6 +2,7 @@
 * [https://www.pololu.com/category/202/romi-chassis-and-accessories Pololu Romi Chassis with geared motors]
 ** [https://www.pololu.com/product/3542 Wheel encoders]
 ** [https://www.pololu.com/product/3500 Chassis - Black]
+* [https://www.servocity.com/sprout Sprout Runt Rover]
 = Cases =
 = Cable assemblies and sub-assemblies =
 == UART, I2C, CAN, Quadrature encoders, PWR ==
@@ -40,8 +41,8 @@ standard
 * http://www.digikey.com/product-detail/en/anaren/66089-2406/1173-1024-ND/3069146
 = USB devices =
 == USB cameras ==
-* Logitech C270
-* Logitech C920
+* [https://www.amazon.com/Logitech-Desktop-Widescreen-Calling-Recording/dp/B004FHO5Y6 Logitech C270]
+* [https://www.amazon.com/Logitech-Widescreen-Calling-Recording-Desktop/dp/B006JH8T3S Logitech C920]
 = SPI devices =
 == SPI TFT displays ==
 * [https://www.adafruit.com/products/2478 Adafruit 2.4" LCD breakout]
