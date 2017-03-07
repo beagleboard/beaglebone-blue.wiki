@@ -33,6 +33,7 @@ standard
 == Servo motors ==
 6V DC
 * http://www.digikey.com/product-detail/en/900-00005/900-00005-ND/361277?WT.mc_id=IQ_7595_G_pla361277&wt.srch=1&wt.medium=cpc&WT.srch=1&gclid=CJz-qdC9n9ICFRO4wAodOjYLuQ
+* https://hobbyking.com/en_us/power-hd-1900a-servo-1-7kg-0-08sec-9g.html
 == DC motors ==
 6V, typically geared
 = Radio remotes =
