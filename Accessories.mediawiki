@@ -39,6 +39,7 @@ standard
 = Radio remotes =
 = GPS =
 * [https://www.adafruit.com/product/746 Adafruit Ultimate GPS breakout]
+* https://hobbyking.com/en_us/ublox-neo-m8n-gps-with-compass.html
 = Replacement antennas =
 * http://www.digikey.com/product-detail/en/anaren/66089-2406/1173-1024-ND/3069146
 = USB devices =
