@@ -37,6 +37,7 @@ standard
 == DC motors ==
 6V, typically geared
 = Radio remotes =
+* https://www.spektrumrc.com/Products/Default.aspx?ProdID=SPM9545
 * https://hobbyking.com/en_us/orangerx-r110x-dsmx-dsm2-compatible-satellite-receiver.html
 = GPS =
 * [https://www.adafruit.com/product/746 Adafruit Ultimate GPS breakout]
