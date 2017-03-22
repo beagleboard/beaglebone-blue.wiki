@@ -1,2 +1,4 @@
+=GP0=
+* [http://wiki.seeed.cc/Grove-LED_Socket_Kit/ Grove led socket kit v1.3] <pre>cd /sys/class/gpio;echo 49 >export;echo out >gpio49/direction;echo 1 >gpio49/value</pre>
 =GP1=
-* [http://wiki.seeed.cc/Grove-LED_Socket_Kit/ Grove led socket kit v1.3] <pre>cd /sys/class/gpio;echo out >gpio97/direction;echo 1 >gpio97/value</pre>
+* [http://wiki.seeed.cc/Grove-LED_Socket_Kit/ Grove led socket kit v1.3] <pre>cd /sys/class/gpio;echo 97 >export;echo out >gpio97/direction;echo 1 >gpio97/value</pre>
