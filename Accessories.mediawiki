@@ -25,6 +25,7 @@ standard
 = Batteries =
 2S1P LiPo with 3-wire JST-XH charge connection
 * https://hobbyking.com/en_us/turnigy-1000mah-2s-20c-lipo-pack.html
+* https://hobbyking.com/en_us/turnigy-1600mah-2s-20c-losi-mini-sct-pack-part-losb1212.html
 = Power supplies =
 12V with 5.5mm/2.1mm center positive
 * Jameco: [http://www.jameco.com/z/TR9CE4100LCP-A-Globtek-50W-12V-4-16A-AC-to-DC-Regulated-Switching-Wall-Adapter_2229247.html?CID=GOOG&gclid=CL-2js2-n9ICFQQdaQodMgsLMA supply] and [http://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?search_type=jamecoall&catalogId=10001&freeText=38050&langId=-1&productId=38050&storeId=10001&ddkey=http:StoreCatalogDrillDownView power cord]
