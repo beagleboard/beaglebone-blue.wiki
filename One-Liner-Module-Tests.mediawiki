@@ -1,6 +1,5 @@
 =ADC=
-* [http://wiki.seeed.cc/Grove-Rotary_Angle_Sensor/ Grove Rotary Angle Sensor] <br />
-See output on adc_1<pre>rc_test_adc</pre>
+* [http://wiki.seeed.cc/Grove-Rotary_Angle_Sensor/ Grove Rotary Angle Sensor] <br />See output on adc_1<pre>rc_test_adc</pre>
 =GP0=
 * [http://wiki.seeed.cc/Grove-LED_Socket_Kit/ Grove led socket kit v1.3] <pre>cd /sys/class/gpio;echo 49 >export;echo out >gpio49/direction;echo 1 >gpio49/value</pre>
 =GP1=
@@ -8,5 +7,4 @@ See output on adc_1<pre>rc_test_adc</pre>
 =GPS=
 * [https://www.sparkfun.com/products/12751 GPS Receiver - EM-506] <pre>stty -F /dev/ttyO2 ispeed 4800 ospeed 4800;tail -f /dev/ttyO2</pre>
 =I2C=
-* [http://wiki.seeed.cc/Grove-Digital_Light_Sensor/ Grove - Digital Light Sensor] <br />
-See some basic IIO SYSFS interface documentation at https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-bus-iio<pre>cd /sys/bus/i2c/devices/i2c-1;echo tsl2561 0x29 >new_device;cat 1-0029/iio\:device0/in_illuminance0_input</pre>
+* [http://wiki.seeed.cc/Grove-Digital_Light_Sensor/ Grove - Digital Light Sensor] <br />See some basic IIO SYSFS interface documentation at https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-bus-iio<pre>cd /sys/bus/i2c/devices/i2c-1;echo tsl2561 0x29 >new_device;cat 1-0029/iio\:device0/in_illuminance0_input</pre>
