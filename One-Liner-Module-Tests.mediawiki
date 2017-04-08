@@ -1,12 +1,12 @@
 =ADC=
 * [http://wiki.seeed.cc/Grove-Rotary_Angle_Sensor/ Grove Rotary Angle Sensor] <br />See output on adc_1<pre>rc_test_adc</pre>
 =GP0=
-* Grove single GPIO output modules like [http://wiki.seeed.cc/Grove-LED_Socket_Kit/ LED Socket Kit] <pre>cd /sys/class/gpio;echo 49 >export;echo out >gpio49/direction;echo 1 >gpio49/value</pre>
-* Grove single GPIO input modules like [http://wiki.seeed.cc/Grove-IR_Distance_Interrupter_v1.2/ IR Distance Interrupter] <pre>cd /sys/class/gpio;echo 49 >export;echo in >gpio49/direction;cat gpio49/value</pre>
+* Grove single GPIO output modules like [http://wiki.seeed.cc/Grove-LED_Socket_Kit/ LED Socket Kit] or [http://wiki.seeed.cc/Grove-Touch_Sensor/ Touch Sensor]<pre>cd /sys/class/gpio;echo 49 >export;echo out >gpio49/direction;echo 1 >gpio49/value</pre>
+* Grove single GPIO input modules like [http://wiki.seeed.cc/Grove-IR_Distance_Interrupter_v1.2/ IR Distance Interrupter] or [http://wiki.seeed.cc/Grove-Touch_Sensor/ Touch Sensor]<pre>cd /sys/class/gpio;echo 49 >export;echo in >gpio49/direction;cat gpio49/value</pre>
 =GP1=
-* Grove single GPIO output modules like [http://wiki.seeed.cc/Grove-LED_Socket_Kit/ LED Socket Kit] <pre>cd /sys/class/gpio;echo 97 >export;echo out >gpio97/direction;echo 1 >gpio97/value</pre>
-* Grove single GPIO input modules like [http://wiki.seeed.cc/Grove-IR_Distance_Interrupter_v1.2/ IR Distance Interrupter] <pre>cd /sys/class/gpio;echo 97 >export;echo in >gpio97/direction;cat gpio97/value</pre>
+* Grove single GPIO output modules like [http://wiki.seeed.cc/Grove-LED_Socket_Kit/ LED Socket Kit]<pre>cd /sys/class/gpio;echo 97 >export;echo out >gpio97/direction;echo 1 >gpio97/value</pre>
+* Grove single GPIO input modules like [http://wiki.seeed.cc/Grove-IR_Distance_Interrupter_v1.2/ IR Distance Interrupter]<pre>cd /sys/class/gpio;echo 97 >export;echo in >gpio97/direction;cat gpio97/value</pre>
 =GPS=
-* [https://www.sparkfun.com/products/12751 GPS Receiver - EM-506] <pre>stty -F /dev/ttyO2 ispeed 4800 ospeed 4800;tail -f /dev/ttyO2</pre>
+* [https://www.sparkfun.com/products/12751 GPS Receiver - EM-506]<pre>stty -F /dev/ttyO2 ispeed 4800 ospeed 4800;tail -f /dev/ttyO2</pre>
 =I2C=
 * [http://wiki.seeed.cc/Grove-Digital_Light_Sensor/ Grove - Digital Light Sensor] <br />The Linux kernel source has some [https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-bus-iio basic IIO SYSFS interface documentation]<pre>cd /sys/bus/i2c/devices/i2c-1;echo tsl2561 0x29 >new_device;cat 1-0029/iio\:device0/in_illuminance0_input</pre>
