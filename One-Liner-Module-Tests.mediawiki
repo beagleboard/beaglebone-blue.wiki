@@ -1,9 +1,11 @@
 =ADC=
 * [http://wiki.seeed.cc/Grove-Rotary_Angle_Sensor/ Grove Rotary Angle Sensor] <br />See output on adc_1<pre>rc_test_adc</pre>
 =GP0=
-* [http://wiki.seeed.cc/Grove-LED_Socket_Kit/ Grove led socket kit v1.3] <pre>cd /sys/class/gpio;echo 49 >export;echo out >gpio49/direction;echo 1 >gpio49/value</pre>
+* Grove single GPIO output modules like [http://wiki.seeed.cc/Grove-LED_Socket_Kit/ LED Socket Kit] <pre>cd /sys/class/gpio;echo 49 >export;echo out >gpio49/direction;echo 1 >gpio49/value</pre>
+* Grove single GPIO input modules like [http://wiki.seeed.cc/Grove-IR_Distance_Interrupter_v1.2/ IR Distance Interrupter] <pre>cd /sys/class/gpio;echo 49 >export;echo in >gpio49/direction;cat gpio49/value</pre>
 =GP1=
-* [http://wiki.seeed.cc/Grove-LED_Socket_Kit/ Grove led socket kit v1.3] <pre>cd /sys/class/gpio;echo 97 >export;echo out >gpio97/direction;echo 1 >gpio97/value</pre>
+* Grove single GPIO output modules like [http://wiki.seeed.cc/Grove-LED_Socket_Kit/ LED Socket Kit] <pre>cd /sys/class/gpio;echo 97 >export;echo out >gpio97/direction;echo 1 >gpio97/value</pre>
+* Grove single GPIO input modules like [http://wiki.seeed.cc/Grove-IR_Distance_Interrupter_v1.2/ IR Distance Interrupter] <pre>cd /sys/class/gpio;echo 97 >export;echo in >gpio97/direction;cat gpio97/value</pre>
 =GPS=
 * [https://www.sparkfun.com/products/12751 GPS Receiver - EM-506] <pre>stty -F /dev/ttyO2 ispeed 4800 ospeed 4800;tail -f /dev/ttyO2</pre>
 =I2C=
