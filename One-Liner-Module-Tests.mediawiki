@@ -5,7 +5,7 @@
 * Grove single GPIO input modules like [http://wiki.seeed.cc/Grove-IR_Distance_Interrupter_v1.2/ IR Distance Interrupter] or [http://wiki.seeed.cc/Grove-Touch_Sensor/ Touch Sensor]<pre>cd /sys/class/gpio;echo 49 >export;cd gpio49;echo in >direction;watch -n0 cat value</pre>
 =GP1=
 * Grove single GPIO output modules like [http://wiki.seeed.cc/Grove-LED_Socket_Kit/ LED Socket Kit]<pre>cd /sys/class/gpio;echo 97 >export;cd gpio97;echo out >direction;while sleep 1;do echo 0 >value;sleep 1;echo 1 >value;done</pre>
-* Grove single GPIO input modules like [http://wiki.seeed.cc/Grove-IR_Distance_Interrupter_v1.2/ IR Distance Interrupter] or [http://wiki.seeed.cc/Grove-Touch_Sensor/ Touch Sensor]<pre>cd /sys/class/gpio;echo 97 >export;cd gpio 97;echo in >direction;watch -n0 cat value</pre>
+* Grove single GPIO input modules like [http://wiki.seeed.cc/Grove-IR_Distance_Interrupter_v1.2/ IR Distance Interrupter] or [http://wiki.seeed.cc/Grove-Touch_Sensor/ Touch Sensor]<pre>cd /sys/class/gpio;echo 97 >export;cd gpio97;echo in >direction;watch -n0 cat value</pre>
 =GPS=
 * [https://www.sparkfun.com/products/12751 GPS Receiver - EM-506]<pre>stty -F /dev/ttyO2 ispeed 4800 ospeed 4800;tail -f /dev/ttyO2</pre>
 =I2C=
