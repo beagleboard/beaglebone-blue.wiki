@@ -14,4 +14,4 @@ They all start with rc_
     rc_check_model        rc_test_drivers       
     rc_cpu_freq           rc_test_dsm         
 
-Try them out to try out the various functions of the board. The source code for this code is at [Very Cool Code](https://github.com/StrawsonDesign/Robotics_Cape_Installer)
+Try them out to try out the various functions of the board. The source code for these tests and demos is at [Robotics cape installer at github](https://github.com/StrawsonDesign/Robotics_Cape_Installer)
