@@ -1,8 +1,10 @@
 You will usually want to have a fixed ip if you are doing robotics, 
 so you have a standard ip to connect to. 
 If you are already connected in dhcp you can borrow some of the settings from that to use in your new configurations.
-type **route** and make a note of the default one, (in the example below 192.168.1.1)
-**cat /etc/resolv.conf** and take a note of the nameserver, (in the example below 8.8.8.8)
+    route  
+make a note of the default one, (in the example below 192.168.1.1)
+    cat /etc/resolv.conf
+make a note of the nameserver, (in the example below 8.8.8.8)
 
 In my case I wanted 192.168.1.7 to do this,
 
