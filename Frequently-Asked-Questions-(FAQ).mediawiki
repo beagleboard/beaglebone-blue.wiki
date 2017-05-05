@@ -4,6 +4,39 @@ __TOC__
 SSID: BeagleBone-<em>XXXX</em> where <em>XXXX</em> is based upon the board's assigned unique hardware address <br>
 Password: <em>BeagleBone</em>
 
+===I've connected to BeagleBone Blue's access point. How do I get logged into the board?===
+Browse to http://192.168.8.1:3000 to open the Cloud9 IDE and get access to the Linux command prompt.
+
+===How do I connect BeagleBone Blue to my own WiFi network?===
+From the bash command prompt in Linux.
+<ol>
+	<li>sudo -s</li>(become superuser/root)
+	<li>cd /etc/network/</li>
+	<li>ifconfig</li> (Note the wifi inet address, if it is already set, you are done!)
+	<li>connmanctl<br>
+	tether wifi off<br>	
+enable wifi<br>
+scan wifi<br>
+services<br>(at this point you should see your network appear along with other stuff, in my case it was "AR Crystal wifi_f45eab2f1ee1_6372797774616c_managed_psk")
+</li>
+
+	<li>nano interfaces</li> (or whatever editor you like)
+	<li>
+	remove the comment # from the wifi lines so it now appears like<br>
+##connman: WiFi<br>
+#<br>
+connmanctl<br>
+connmanctl> tether wifi off<br>
+connmanctl> enable wifi<br>
+connmanctl> scan wifi<br>
+connmanctl> services<br>
+connmanctl> agent on<br>
+connmanctl> connect wifi_f45eab2f1ee1_6372797774616c_managed_psk<br>
+connmanctl> quit<br></li>
+<li>exit</li>
+	<li>note that you will need to fill in your own network data</li>
+</ol>
+
 ===Where can I find examples and APIs for programming BeagleBone Blue?===
 http://strawsondesign.com
 
