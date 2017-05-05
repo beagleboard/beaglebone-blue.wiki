@@ -18,17 +18,15 @@ If you've connected via USB instead, the address will be either http://192.168.6
 ===How do I connect BeagleBone Blue to my own WiFi network?===
 From the bash command prompt in Linux.
 <ol>
-	<li>sudo -s</li>(become superuser/root)
-	<li>connmanctl<br>
-connmanctl> tether wifi off<br>	
-connmanctl> enable wifi<br>
-connmanctl> scan wifi<br>
-connmanctl> services<br>(at this point you should see your network appear along with other stuff, in my case it was "AR Crystal wifi_f45eab2f1ee1_6372797774616c_managed_psk")
-</li>
-	<li>
-connmanctl> agent on<br>
-connmanctl> connect wifi_f45eab2f1ee1_6372797774616c_managed_psk<br>
-connmanctl> quit<br></li>
+	<li><em>sudo -s</em> (become superuser/root)</li>
+	<li><em>connmanctl</em><br>
+connmanctl> <em>tether wifi off</em> (not really necessary on latest images)<br>	
+connmanctl> <em>enable wifi</em> (not really necessary)<br>
+connmanctl> <em>scan wifi</em><br>
+connmanctl> <em>services</em>(at this point you should see your network appear along with other stuff, in my case it was "AR Crystal wifi_f45eab2f1ee1_6372797774616c_managed_psk")
+connmanctl> <em>agent on</em><br>
+connmanctl> <em>connect wifi_f45eab2f1ee1_6372797774616c_managed_psk</em><br>
+connmanctl> <em>quit</em><br></li>
 </ol>
 
 ===Where can I find examples and APIs for programming BeagleBone Blue?===
