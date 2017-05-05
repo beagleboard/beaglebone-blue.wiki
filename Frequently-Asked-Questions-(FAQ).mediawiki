@@ -1,3 +1,5 @@
-=What is the name of the access point SSID and password default on BeagleBone Blue?=
+__TOC__
+
+===What is the name of the access point SSID and password default on BeagleBone Blue?===
 SSID: BeagleBone-<em>XXXX</em> where <em>XXXX</em> is based upon the board's assigned unique hardware address <br>
 Password: <em>BeagleBone</em>
