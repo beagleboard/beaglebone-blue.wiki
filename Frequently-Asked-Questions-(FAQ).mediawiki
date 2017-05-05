@@ -16,7 +16,7 @@ Browse to http://192.168.8.1:3000 to open the Cloud9 IDE and get access to the L
 If you've connected via USB instead, the address will be either http://192.168.6.2:3000 or http://192.168.7.2:3000, depending on the USB networking drivers provided by your operating system.
 
 ===How do I connect BeagleBone Blue to my own WiFi network?===
-From the bash command prompt in Linux.
+From the bash command prompt in Linux:
 <ol>
 	<li><em>sudo -s</em> (become superuser/root)</li>
 	<li><em>connmanctl</em><br>
