@@ -30,7 +30,7 @@ connmanctl> <em>quit</em><br></li>
 </ol>
 
 ===Where can I find examples and APIs for programming BeagleBone Blue?===
-http://strawsondesign.com
+http://www.strawsondesign.com/#!manual-install
 
 ===I'm running an image off of a microSD card. How do I write it to the on-board eMMC flash?===
 <em>TBD</em>
