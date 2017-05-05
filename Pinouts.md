@@ -1,0 +1,1 @@
+![](https://github.com/iplayfast/beaglebone-blue/blob/master/docs/BeagleBone_Blue_pinouts.png)
