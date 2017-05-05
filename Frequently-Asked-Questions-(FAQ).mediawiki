@@ -1,4 +1,10 @@
 __TOC__
+===What system firmware should I use for starting to explore my BeagleBone Blue?===
+Download the latest 'iot' image from https://beagleboard.org/latest-images. As of this writing, that image is https://debian.beagleboard.org/images/bone-debian-8.7-iot-armhf-2017-03-19-4gb.img.xz.
+
+Use http://etcher.io for writing that image to a 4GB or larger microSD card.
+
+Power-up your BeagleBone Blue with the newly created microSD card to run this firmware image.
 
 ===What is the name of the access point SSID and password default on BeagleBone Blue?===
 SSID: BeagleBone-<em>XXXX</em> where <em>XXXX</em> is based upon the board's assigned unique hardware address <br>
@@ -28,3 +34,16 @@ connmanctl> quit<br></li>
 ===Where can I find examples and APIs for programming BeagleBone Blue?===
 http://strawsondesign.com
 
+===I'm running an image off of a microSD card. How do I write it to the on-board eMMC flash?===
+<em>TBD</em>
+
+===I've got my on-board eMMC flash configured in a nice way. How do I copy that to other BeagleBone Blue boards?===
+As root, run the /opt/scripts/tools/eMMC/beaglebone-black-make-microSD-flasher-from-eMMC.sh script with a blank 4GB or larger microSD card installed and wait for the script to complete execution.
+
+Remove the microSD card.
+
+Boot your other BeagleBone Blue boards off of this newly updated microSD card and wait for the flashing process to complete. You'll know it successfully started when you see the "larson scanner" running on the LEDs. You'll know it successfully completed when it shuts off the board.
+
+Remove the microSD card.
+
+Reboot your newly flashed board.
