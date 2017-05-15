@@ -19,4 +19,4 @@ the --ipv4 says to use ipv4 settings (as opposed to ipv6), the manual means we a
 192.168.1.7 is the ip address we want. (use your own of course).
 255.255.255.0 is the network mask
 192.168.1.1 is the route to the internet. (You're might be different, but this is common).
---nameservers 8.8.8.8 says where to find the ip address for a given domain name. the 8.8.88 says use's googles 
+--nameservers 8.8.8.8 says where to find the ip address for a given domain name. the 8.8.8.8 says use's googles 
