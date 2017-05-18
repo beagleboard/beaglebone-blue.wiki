@@ -1,5 +1,5 @@
 flash firmware
-You have probably plugged your board in, and gone to the boards webserver but you want to use something more hands on! 1. Update the firmware to the latest and greatest instructions here One thing the instructions don't mention is that you need to edit a file in the boot directory in order for the sdcard to be flashed onto the firmware.
+You have probably plugged your board in, and gone to the boards webserver but you want to use something more hands on! 1. Update the firmware to the latest and greatest instructions [here](http://192.168.1.7/bone101/Support/BoneScript/updates/) One thing the instructions don't mention is that you need to edit a file in the boot directory in order for the sdcard to be flashed onto the firmware.
 
     edit /boot/uEnv on the sdcard.
     Change
