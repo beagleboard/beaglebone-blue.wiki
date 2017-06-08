@@ -10,11 +10,15 @@
 * https://hobbyking.com/en_us/jst-sh-4pin-male-with-pig-tail.html
 * https://www.sparkfun.com/products/10359
 * http://www.cablesandconnectors.com 4" ribbon PN #4904
+* https://www.digikey.com/products/en?keywords=ASSHSSH28K305 wires
+* https://www.digikey.com/product-detail/en/jst-sales-america-inc/SHR-04V-S-B/455-1379-ND/759868 housings
 == SPI, GPIO, ADC ==
 6-wire JST-SH
 * https://hobbyking.com/en_us/jst-sh-6pin-male-with-pig-tail.html
 * https://www.sparkfun.com/products/10361
 * http://www.cablesandconnectors.com 50cm length PN #49406
+* https://www.digikey.com/products/en?keywords=ASSHSSH28K305 wires
+* https://www.digikey.com/product-detail/en/jst-sales-america-inc/SHR-06V-S-B/455-1381-ND/759870 housings
 == Motors ==
 2-wire JST-ZH
 * [http://www.digikey.com/product-detail/en/jst-sales-america-inc/ASZHSZH28K152/455-3079-ND/6009455 wires]
