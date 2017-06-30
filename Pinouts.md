@@ -7,3 +7,11 @@ UT1
 
     config-pin P9.24 uart
     config-pin P9.26 uart
+
+GPS
+=================
+
+## UART (/dev/ttyS2)
+
+    config-pin P9.21 uart
+    config-pin P9.22 uart
