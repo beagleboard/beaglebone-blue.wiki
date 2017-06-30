@@ -1,6 +1,12 @@
+Table of contents
+=================
+
+  * [UT1](#UT1)
+
 ![](https://github.com/iplayfast/beaglebone-blue/blob/master/docs/BeagleBone_Blue_pinouts.png)
 
 # UT1
+=================
 
 ## UART (/dev/ttyS1)
 
