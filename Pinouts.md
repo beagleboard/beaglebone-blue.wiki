@@ -1,8 +1,7 @@
 ![](https://github.com/iplayfast/beaglebone-blue/blob/master/docs/BeagleBone_Blue_pinouts.png)
-
-Connector pin details 
-=================
-[from schematic](https://github.com/beagleboard/beaglebone-blue/blob/master/BeagleBone_Blue_sch.pdf)
+  
+* Connector pinout [details](https://github.com/beagleboard/beaglebone-blue/blob/master/BeagleBone_Blue_sch.pdf) from schematic(s)
+* BeagleBone Blue [Pin Table](https://github.com/beagleboard/beaglebone-blue/blob/master/BeagleBone_Blue_Pin_Table.csv)
 
 UT1
 =================
