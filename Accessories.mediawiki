@@ -5,25 +5,25 @@
 * [https://www.servocity.com/sprout Sprout Runt Rover]
 = Cases =
 = Cable assemblies and sub-assemblies =
-Beware; purchased pre-made connector assembly wire colors may not reflect true pin designations
+Beware; purchased pre-made connector assembly wire colors may not reflect true pin designations. These assemblies are readily available from [https://www.digikey.com Digi-Key], [https://sparkfun.com SparkFun], [https://hobbyking.com Hobby King], and [http://cablesandconnectors.com Cables and Connectors].
 == UART, I2C, CAN, Quadrature encoders, PWR ==
 4-wire JST-SH
 * https://hobbyking.com/en_us/jst-sh-4pin-male-with-pig-tail.html
-* https://www.sparkfun.com/products/10359
-* http://www.cablesandconnectors.com 4" ribbon PN #4904
-* https://www.digikey.com/products/en?keywords=ASSHSSH28K305 wires
-* https://www.digikey.com/product-detail/en/jst-sales-america-inc/SHR-04V-S-B/455-1379-ND/759868 housings
+* [https://www.sparkfun.com/products/10359 SparkFun PN 10359]
+* [http://www.cablesandconnectors.com/search/search.php?k=49404 Cables and Connectors 4" ribbon PN #4904]
+* [https://www.digikey.com/products/en?keywords=ASSHSSH28K305 Digi-Key wires]
+* [https://www.digikey.com/product-detail/en/jst-sales-america-inc/SHR-04V-S-B/455-1379-ND/759868 Digi-Key housings]
 == SPI, GPIO, ADC ==
 6-wire JST-SH
 * https://hobbyking.com/en_us/jst-sh-6pin-male-with-pig-tail.html
-* https://www.sparkfun.com/products/10361
-* http://www.cablesandconnectors.com 50cm length PN #49406
-* https://www.digikey.com/products/en?keywords=ASSHSSH28K305 wires
-* https://www.digikey.com/product-detail/en/jst-sales-america-inc/SHR-06V-S-B/455-1381-ND/759870 housings
+* [https://www.sparkfun.com/products/10361 SparkFun PN 10361]
+* [http://www.cablesandconnectors.com/search/search.php?k=49406 Cables and Connectors 50cm length PN #49406]
+* [https://www.digikey.com/products/en?keywords=ASSHSSH28K305 Digi-Key wires]
+* [https://www.digikey.com/product-detail/en/jst-sales-america-inc/SHR-06V-S-B/455-1381-ND/759870 Digi-Key housings]
 == Motors ==
 2-wire JST-ZH
-* [http://www.digikey.com/product-detail/en/jst-sales-america-inc/ASZHSZH28K152/455-3079-ND/6009455 wires]
-* [http://www.digikey.com/product-detail/en/jst-sales-america-inc/ZHR-2/455-1366-ND/566476 receptacle]
+* [http://www.digikey.com/product-detail/en/jst-sales-america-inc/ASZHSZH28K152/455-3079-ND/6009455 Digi-Key wires]
+* [http://www.digikey.com/product-detail/en/jst-sales-america-inc/ZHR-2/455-1366-ND/566476 Digi-Key receptacle]
 == DSM ==
 3-wire JST-ZH
 * https://www.pololu.com/product/2411
