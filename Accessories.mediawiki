@@ -45,10 +45,11 @@ standard
 * http://www.towerpro.com.tw/product/sg92r-7/
 == DC motors ==
 6V, typically geared
+* [https://www.sparkfun.com/products/13302 SparkFun Hobby Gearmotor - 200 RPM (Pair)]
 * [https://www.sparkfun.com/products/11696 SparkFun Hobby Motor - Gear]
 = Radio remotes =
+* [https://hobbyking.com/en_us/orangerx-r110x-dsmx-dsm2-compatible-satellite-receiver.html Hobby King OrangeRX satellite receiver]
 * https://www.spektrumrc.com/Products/Default.aspx?ProdID=SPM9545
-* https://hobbyking.com/en_us/orangerx-r110x-dsmx-dsm2-compatible-satellite-receiver.html
 = GPS =
 * [https://www.sparkfun.com/products/12751 Sparkfun GPS Receiver - EM-506 (48 Channel)]
 * [https://www.adafruit.com/product/746 Adafruit Ultimate GPS breakout]
