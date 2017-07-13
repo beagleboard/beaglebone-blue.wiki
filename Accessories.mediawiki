@@ -5,6 +5,7 @@
 * [https://www.servocity.com/sprout Sprout Runt Rover]
 = Cases =
 = Cable assemblies and sub-assemblies =
+Beware; purchased pre-made connector assembly wire colors may not reflect true pin designations
 == UART, I2C, CAN, Quadrature encoders, PWR ==
 4-wire JST-SH
 * https://hobbyking.com/en_us/jst-sh-4pin-male-with-pig-tail.html
