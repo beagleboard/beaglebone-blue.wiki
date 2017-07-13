@@ -5,7 +5,7 @@
 * [https://www.servocity.com/sprout Sprout Runt Rover]
 = Cases =
 = Cable assemblies and sub-assemblies =
-Beware; purchased pre-made connector assembly wire colors may not reflect true pin designations. These assemblies are readily available from [https://www.digikey.com Digi-Key], [https://sparkfun.com SparkFun], [https://hobbyking.com Hobby King], [https://www.pololu.com Pololu], and [http://cablesandconnectors.com Cables and Connectors].
+Beware; purchased pre-made connector assembly wire colors may not reflect true pin designations. These assemblies are readily available from [https://www.digikey.com Digi-Key], [https://sparkfun.com SparkFun], [https://hobbyking.com Hobby King], [https://www.pololu.com Pololu] and [http://cablesandconnectors.com Cables and Connectors].
 == UART, I2C, CAN, Quadrature encoders, PWR ==
 4-wire JST-SH (1mm pitch)
 * https://hobbyking.com/en_us/jst-sh-4pin-male-with-pig-tail.html
