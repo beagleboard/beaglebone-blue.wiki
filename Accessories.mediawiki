@@ -1,5 +1,5 @@
 = Chassis and kits =
-* [https://www.hackster.io/renaissance-robotics/edumip-13a29c EduMIP]
+* [https://www.renaissancerobotics.com/edumip.html EduMIP]
 * [https://www.pololu.com/category/202/romi-chassis-and-accessories Pololu Romi Chassis with geared motors]
 ** [https://www.pololu.com/product/3542 Wheel encoders]
 ** [https://www.pololu.com/product/3500 Chassis - Black]
