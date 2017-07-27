@@ -1,4 +1,9 @@
 __TOC__
+===Are there any books to help me get started?===
+The book [https://github.com/jadonk/BeagleBone-Robotic-Projects-Second-Edition BeagleBone Robotic Projects, Second Edition] specifically covers how to get started building robots with BeagleBone Blue.
+
+For more general books on BeagleBone, Linux and other related topics, see https://beagleboard.org/books.
+
 ===What system firmware should I use for starting to explore my BeagleBone Blue?===
 Download the latest 'iot' image from https://beagleboard.org/latest-images. As of this writing, that image is https://debian.beagleboard.org/images/bone-debian-8.7-iot-armhf-2017-03-19-4gb.img.xz.
 
