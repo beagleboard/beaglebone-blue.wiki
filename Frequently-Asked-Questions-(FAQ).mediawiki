@@ -45,3 +45,10 @@ Boot your other BeagleBone Blue boards off of this newly updated microSD card an
 Remove the microSD card.
 
 Reboot your newly flashed board.
+
+===I have some low-latency I/O tasks. How do I get started programming the BeagleBone PRUs?===
+There is a "Hello, World" app at https://gist.github.com/jadonk/2ecf864e1b3f250bad82c0eae12b7b64 that will get you blinking the USRx LEDS.
+
+The [https://github.com/StrawsonDesign/Robotics_Cape_Installer libroboticscape software] provides examples that are pre-built and included in the BeagleBone Blue software images for running the servo/ESC outputs and fourth quadrature encoder input. You can use those firmware images as a basis for building your own: https://github.com/StrawsonDesign/Robotics_Cape_Installer/tree/master/pru_firmware
+
+You can find some more at https://beagleboard.org/pru
