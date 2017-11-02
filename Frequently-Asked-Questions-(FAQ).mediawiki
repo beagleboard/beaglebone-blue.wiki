@@ -61,5 +61,4 @@ The [https://github.com/StrawsonDesign/Robotics_Cape_Installer libroboticscape s
 You can find some more at https://beagleboard.org/pru
 
 ===What is the operating temperature range?===
-0..70
-Without processor it is -20..70
+`0..70` due to processor, else `-20..70`
