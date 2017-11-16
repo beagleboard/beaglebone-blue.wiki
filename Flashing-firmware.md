@@ -1,4 +1,4 @@
-1. Depending on the image (use BBBL not BBB images!) one may need to edit the file `/boot/uEnv.txt` on the SD card in order for the SD card contents to be flashed onto the firmware eMMC. (Otherwise it will simply boot the SD image.)
+1. (optional, enabled by default for some `BBBL-blank` images) Depending on the image (use BBBL not BBB images!) one may need to edit the file `/boot/uEnv.txt` on the SD card in order for the SD card contents to be flashed onto the firmware eMMC. (Otherwise it will simply boot the SD image.)
 Thus uncomment the line containing `init-eMMC-flasher-v<number>.sh` either manually or using these commands substituting `X`:
     * `sudo mount /dev/emmcblkXp1 /mnt`
     * `cd /mnt`
@@ -6,11 +6,8 @@ Thus uncomment the line containing `init-eMMC-flasher-v<number>.sh` either manua
 
 1. Eject the sdcard from your computer.
 1. Put it into your BeagleBoneBlue.
-1. Hold the update button labeled `SD` (the one by itself).
+1. Hold the update button labeled `SD` (the one by itself) to boot off the sdcard.
 1. Restart (RST button) or power up (while still pushing SD button).
-
-This tells the board to boot off the sdcard, with the instruction to
-flash the sdcard onto the boards firmware (this is the default option for some `BBBL-blank` images).
 
 Flashing can take some minutes.
 
