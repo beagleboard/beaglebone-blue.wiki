@@ -1,6 +1,8 @@
 1. Depending on the image (use BBBL not BBB images!) one may need to edit the file `/boot/uEnv.txt` on the SD card in order for the SD card contents to be flashed onto the firmware eMMC. (Otherwise it will simply boot the SD image.)
-Thus uncomment the line containing `init-eMMC-flasher-v<number>.sh` either manually or using this command:
-`sed -i 's_#\(cmdline=init=/opt/scripts/tools/eMMC/init-eMMC-flasher-v[0-9]+.sh\)_\1_' /path/to/emmcblkX/mount/boot/uEnv.txt` where `X` usually is `0` depending on how many SD card slots are available on the host.
+Thus uncomment the line containing `init-eMMC-flasher-v<number>.sh` either manually or using these commands:
+  * `sudo mount /dev/emmcblkXp1 /mnt`
+  * `cd /mnt`
+  * `sed -i 's_#[ ]*\(cmdline=init=/opt/scripts/tools/eMMC/init-eMMC-flasher-v[0-9]+.sh\)_\1_' boot/uEnv.txt` 
 
 1. Eject the sdcard from your computer.
 1. Put it into your BeagleBoneBlue.
