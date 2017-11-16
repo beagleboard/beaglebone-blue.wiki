@@ -1,4 +1,3 @@
-flash firmware
 Depending on the image (use BBBL not BBB images!) one may need to edit a file in the `boot` directory in order for the sdcard to be flashed onto the firmware emmc. Otherwise it will simply boot the SD image.
 
     sed -i 's_#\(cmdline=init=/opt/scripts/tools/eMMC/init-eMMC-flasher-v[0-9]+.sh\)_\1_' /boot/uEnv.txt
