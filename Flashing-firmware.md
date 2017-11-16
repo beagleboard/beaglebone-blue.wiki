@@ -1,5 +1,5 @@
 1. Depending on the image (use BBBL not BBB images!) one may need to edit the file `/boot/uEnv.txt` on the SD card in order for the SD card contents to be flashed onto the firmware eMMC. (Otherwise it will simply boot the SD image.)
-Thus uncomment the line containing `init-eMMC-flasher-v<number>.sh` either manually or using these commands:
+Thus uncomment the line containing `init-eMMC-flasher-v<number>.sh` either manually or using these commands substituting `X`:
     * `sudo mount /dev/emmcblkXp1 /mnt`
     * `cd /mnt`
     * `sed -i 's_#[ ]*\(cmdline=init=/opt/scripts/tools/eMMC/init-eMMC-flasher-v[0-9]+.sh\)_\1_' boot/uEnv.txt` 
