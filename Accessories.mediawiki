@@ -48,20 +48,21 @@ standard
 = Motors =
 == Servo motors ==
 6V DC
-* http://www.digikey.com/product-detail/en/900-00005/900-00005-ND/361277?WT.mc_id=IQ_7595_G_pla361277&wt.srch=1&wt.medium=cpc&WT.srch=1&gclid=CJz-qdC9n9ICFRO4wAodOjYLuQ
-* https://hobbyking.com/en_us/power-hd-1900a-servo-1-7kg-0-08sec-9g.html
-* http://www.towerpro.com.tw/product/sg92r-7/
+* [http://www.digikey.com/product-detail/en/900-00005/900-00005-ND/361277?WT.mc_id=IQ_7595_G_pla361277&wt.srch=1&wt.medium=cpc&WT.srch=1&gclid=CJz-qdC9n9ICFRO4wAodOjYLuQ Parallax Inc. 900-00005 Standard Servo]
+* [https://hobbyking.com/en_us/power-hd-1900a-servo-1-7kg-0-08sec-9g.html Hobby King SKU HD-1900A]
+* [http://www.towerpro.com.tw/product/sg92r-7/ TowerPro SG92R-7]
 == DC motors ==
 6V, typically geared
 * [https://www.sparkfun.com/products/13302 SparkFun Hobby Gearmotor - 200 RPM (Pair)]
 * [https://www.sparkfun.com/products/11696 SparkFun Hobby Motor - Gear]
 = Radio remotes =
 * [https://hobbyking.com/en_us/orangerx-r110x-dsmx-dsm2-compatible-satellite-receiver.html Hobby King OrangeRX satellite receiver]
-* https://www.spektrumrc.com/Products/Default.aspx?ProdID=SPM9545
+* [https://www.spektrumrc.com/Products/Default.aspx?ProdID=SPM9545 Spektrum DSM2 Remote Receiver]
 = GPS =
 * [https://www.sparkfun.com/products/12751 Sparkfun GPS Receiver - EM-506 (48 Channel)]
 * [https://www.adafruit.com/product/746 Adafruit Ultimate GPS breakout]
-* https://hobbyking.com/en_us/ublox-neo-m8n-gps-with-compass.html
+* [https://hobbyking.com/en_us/ublox-neo-m8n-gps-with-compass.html Ublox Neo-M8N GPS with Compass]
+* [https://www.seeedstudio.com/Grove-GPS-p-959.html SeeedStudio Grove - GPS]
 = Replacement antennas =
 * http://www.digikey.com/product-detail/en/anaren/66089-2406/1173-1024-ND/3069146
 = USB devices =
