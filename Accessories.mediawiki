@@ -64,7 +64,9 @@ standard
 * [https://hobbyking.com/en_us/ublox-neo-m8n-gps-with-compass.html Ublox Neo-M8N GPS with Compass]
 * [https://www.seeedstudio.com/Grove-GPS-p-959.html SeeedStudio Grove - GPS]
 = Replacement antennas =
-* http://www.digikey.com/product-detail/en/anaren/66089-2406/1173-1024-ND/3069146
+* LSR: [https://www.digikey.com/product-detail/en/laird-wireless-thermal-systems/001-0001/001-0001-ND/2696493 antenna] and [https://www.digikey.com/product-detail/en/lsr/080-0001/080-0001-ND/2696495 cable]
+* [http://www.digikey.com/product-detail/en/anaren/66089-2406/1173-1024-ND/3069146 Anaren U.FL 2.4GHz 6MM Antenna]
+* [http://www.ti.com/lit/ug/swru437/swru437.pdf TI approved antennas]
 = USB devices =
 == USB cameras ==
 * [https://www.amazon.com/Logitech-Desktop-Widescreen-Calling-Recording/dp/B004FHO5Y6 Logitech C270]
