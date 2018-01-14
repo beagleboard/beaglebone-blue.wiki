@@ -76,6 +76,7 @@ standard
 == SPI TFT displays ==
 * [https://www.adafruit.com/products/2478 Adafruit 2.4" LCD breakout]
 = I2C devices =
+* See [[One-Liner-Module-Tests#Grove_I2C_modules]]
 = UART devices =
 == Computer serial adapters ==
 * [https://www.sparkfun.com/products/9717 Sparkfun FTDI Cable 5V VCC-3.3V I/O]
