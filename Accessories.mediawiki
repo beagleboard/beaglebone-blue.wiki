@@ -82,3 +82,4 @@ standard
 * [https://www.sparkfun.com/products/9717 Sparkfun FTDI Cable 5V VCC-3.3V I/O]
 * [https://www.adafruit.com/product/70 Adafruit FTDI Serial TTL-232 USB Cable]
 = Bluetooth devices =
+* [https://github.com/beagleboard/beaglebone-blue/wiki/One-Liner-Module-Tests#Grove_I2C_modules WowWee Groove Cube Speaker]
