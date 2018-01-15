@@ -42,6 +42,8 @@ Programming in Python: https://github.com/mcdeoliveira/rcpy
 ===I'm running an image off of a microSD card. How do I write it to the on-board eMMC flash?===
 <em>TBD</em>
 
+Meanwhile, as root, run the /opt/scripts/tools/eMMC/bbb-eMMC-flasher-eewiki-ext4.sh script which will create a copy of the system in your microSD to a new single ext4 partition on the on-board eMMC.
+
 ===I've got my on-board eMMC flash configured in a nice way. How do I copy that to other BeagleBone Blue boards?===
 As root, run the /opt/scripts/tools/eMMC/beaglebone-black-make-microSD-flasher-from-eMMC.sh script with a blank 4GB or larger microSD card installed and wait for the script to complete execution.
 
