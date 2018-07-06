@@ -14,7 +14,7 @@ Four of the 6-pin JST SH (1mm pitch) connectors, with 150mm 28AWG wires, for SPI
 * [https://www.renaissancerobotics.com/JST_Jumper_Bundle.html Renaissance Robotics JST Jumper Bundle]
 == UART, I2C, CAN, Quadrature encoders, PWR ==
 4-wire JST-SH (1mm pitch)
-* [https://www.seeedstudio.com/Grove-Universal-4-Pin-to-Beaglebone-Blue-4-Pin-Female-JST-SH-Convertion-Cable-(10-pcs-pack)-p-3026.html 4-wire Grove cable]
+* [https://www.seeedstudio.com/Grove-Universal-4-Pin-to-Beaglebone-Blue-4-Pin-Female-JST-SH-Convertion-Cable-(10-pcs-pack)-p-3026.html 4-wire Grove cable] [https://www.digikey.com/product-detail/en/seeed-technology-co-ltd/114991495/1597-1622-ND/8558386 Digi-Key]
 * [https://hobbyking.com/en_us/jst-sh-4pin-male-with-pig-tail.html Hobby King SKU 258000190-0]
 * [https://www.sparkfun.com/products/10359 SparkFun PN 10359]
 * [http://www.cablesandconnectors.com/search/search.php?k=49404 Cables and Connectors 4" ribbon PN #4904]
