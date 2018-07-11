@@ -1,6 +1,6 @@
 Convert Image to Flasher Image
 
-Windows PCs
+# Windows PCs
 1. Make sure you already burned the image you want on the micro sd card. 
 1. Make sure you don't have the micro sd card plugged into your board.
 1. Boot the board
@@ -16,7 +16,9 @@ Windows PCs
 * `sudo su`
 * `echo "cmdline=init=/opt/scripts/tools/eMMC/init-eMMC-flasher-v3.sh" >> sd_tmp/boot/uEnv.txt`
 * `exit` (Note: Very important that you run this command to prevent messing up your filsystem)
-Linux/Mac PCs
+* `sudo umount sd_tmp`
+
+# Linux/Mac PCs
 1. Make sure you already burned the image you want on the micro sd card. 
 1. Using a sd card reader, plug your micro sd card into the reader and connect the sd card reader to your computer.
 1. On the SD card edit the file `/boot/uEnv.txt` in order for the SD card contents to be flashed onto the firmware eMMC. (Otherwise the BBBL will do no more than boot the SD image.)
@@ -27,12 +29,14 @@ Uncomment the line containing `init-eMMC-flasher-v<number>.sh` either manually o
 
 1. Eject the sdcard from your computer.
 1. Put it into your BeagleBoneBlue.
+
+1. If your board was already powered on then power it off
 1. Hold the update button labeled `SD` (the one by itself) to boot off the sdcard.
 1. Restart (RST button) or power up (while still pushing SD button).
 
 Flashing can take some minutes.
 
-## How to tell if it is flashing?
+# How to tell if it is flashing?
 
 At first a blue heartbeat is shown indicating the image is booted. On flash procedure start the blue user LEDs light up in a cylon pattern (back and forth).
 
