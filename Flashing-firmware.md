@@ -1,4 +1,24 @@
-1. (optional, already enabled by default for some `BBBL-*` images) On the SD card edit the file `/boot/uEnv.txt` in order for the SD card contents to be flashed onto the firmware eMMC. (Otherwise the BBBL will do no more than boot the SD image.)
+Convert Image to Flasher Image
+
+Windows PCs
+1. Make sure you already burned the image you want on the micro sd card. 
+1. Make sure you don't have the micro sd card plugged into your board.
+1. Boot the board
+1. Connect to the board via serial or ssh so that your on the command prompt.
+1. Plug the micro sd card into the board.
+1. Type dmesg in the terminal window
+1. The last line from the output should say something like (the numbering may differ slightly):
+"[ 2805.442940]  mmcblk0: p1"
+1. You want to take the above and combine it together. For the above example it will change to "mmcblk0p1"
+1. In the terminal window enter the following commands:
+* `mkdir sd_tmp`
+* `sudo mount /dev/mmcblk0p1 sd_tmp` (Note: Replace mmcblk0p1 with the correct value from the prior step)
+* `echo "cmdline=init=/opt/scripts/tools/eMMC/init-eMMC-flasher-v3.sh" >> sd_tmp/boot/uEnv.txt`
+
+Linux/Mac PCs
+1. Make sure you already burned the image you want on the micro sd card. 
+1. Using a sd card reader, plug your micro sd card into the reader and connect the sd card reader to your computer.
+1. On the SD card edit the file `/boot/uEnv.txt` in order for the SD card contents to be flashed onto the firmware eMMC. (Otherwise the BBBL will do no more than boot the SD image.)
 Uncomment the line containing `init-eMMC-flasher-v<number>.sh` either manually or using these commands substituting `X` with what your SD card shows in `/dev/`:
     * `sudo mount /dev/emmcblkXp1 /mnt`
     * `cd /mnt`
