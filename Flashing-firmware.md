@@ -9,7 +9,7 @@ Convert Image to Flasher Image
 1. Type dmesg in the terminal window
 1. The last line from the output should say something like (the numbering may differ slightly):
 `"[ 2805.442940]  mmcblk0: p1"`
-1. You want to take the above and combine it together. For the above example it will change to "mmcblk0p1"
+1. You want to take the above and combine it together by removing the : and space. For the above example it will change to "mmcblk0p1"
 1. In the terminal window enter the following commands:
     * `mkdir sd_tmp`
     * `sudo mount /dev/mmcblk0p1 sd_tmp` (Note: Replace mmcblk0p1 with the correct value from the prior step)
