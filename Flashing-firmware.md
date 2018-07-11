@@ -13,8 +13,9 @@ Windows PCs
 1. In the terminal window enter the following commands:
 * `mkdir sd_tmp`
 * `sudo mount /dev/mmcblk0p1 sd_tmp` (Note: Replace mmcblk0p1 with the correct value from the prior step)
+* `sudo su`
 * `echo "cmdline=init=/opt/scripts/tools/eMMC/init-eMMC-flasher-v3.sh" >> sd_tmp/boot/uEnv.txt`
-
+* `exit` (Note: Very important that you run this command to prevent messing up your filsystem)
 Linux/Mac PCs
 1. Make sure you already burned the image you want on the micro sd card. 
 1. Using a sd card reader, plug your micro sd card into the reader and connect the sd card reader to your computer.
