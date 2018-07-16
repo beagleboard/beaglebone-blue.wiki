@@ -29,7 +29,7 @@ Flashing can take some minutes.
 Uncomment the line containing `init-eMMC-flasher-v<number>.sh` either manually or using these commands substituting `X` with what your SD card shows in `/dev/`:
     * `sudo mount /dev/emmcblkXp1 /mnt`
     * `cd /mnt`
-    * `sed -i 's_#[ ]*\(cmdline=init=/opt/scripts/tools/eMMC/init-eMMC-flasher-v[0-9]+.sh\)_\1_' boot/uEnv.txt` 
+    * `sed -i 's_#[ ]*\(cmdline=init=/opt/scripts/tools/eMMC/init-eMMC-flasher-v[0-9]+.*.sh\)_\1_' boot/uEnv.txt` 
 
 1. Eject the sdcard from your computer.
 1. Put it into your BeagleBoneBlue.
