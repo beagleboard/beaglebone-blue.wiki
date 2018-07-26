@@ -1,18 +1,18 @@
 ## Overview
 Most Beaglebones have a built in 4 GB SD card known as a eMMC (embedded MMC). When the boards are made the eMMC is "flashed" with some version of the Beaglebone OS that is usually outdated. Therefore, whenever receiving the Beaglebone it is recommend that you update the eMMC with the last version of the Beaglebone OS or a specific version of it if someone tells you otherwise.
 
+## Required Items
+1. Micro sd card. 4 GB minimum
+1. Micro sd card reader or a built in sd card reader for your PC
+1. Beaglebone image you want to flash.
+1. [Etcher utility](https://etcher.io/) for your PC's OS.
+
 ### Steps Overview
 1. Burn the image you want to flash onto a micro sd card using the Etcher utility.
 1. Boot the Beaglebone like normal and place the micro sd card into the board once booted.
 1. Update the micro sd card image so its in "flashing" mode.
 1. Insert micro sd card, remove power from the Beaglebone, hold sd card select button, power up board
 1. Let the board flash
-
-## Required Items
-1. Micro sd card. 4 GB minimum
-1. Micro sd card reader or a built in sd card reader for your PC
-1. Beaglebone image you want to flash.
-1. [Etcher utility](https://etcher.io/) for your PC's OS.
 
 ## Windows PCs
 1. Download the [Beaglebone OS](https://beagleboard.org/latest-images) image you want to use.
