@@ -26,15 +26,18 @@ Most Beaglebones have a built in 4 GB SD card known as a eMMC (embedded MMC). Wh
     * `"[ 2805.442940]  mmcblk0: p1"`
 1. You want to take the above and combine it together by removing the : and space. For the above example it will change to "mmcblk0p1"
 1. In the terminal window enter the following commands:
-    * `mkdir sd_tmp`
-    * `sudo mount /dev/mmcblk0p1 sd_tmp` (Note: Replace mmcblk0p1 with the correct value from the prior step)
-    * `sudo su`
-    * `echo "cmdline=init=/opt/scripts/tools/eMMC/init-eMMC-flasher-v3.sh" >> sd_tmp/boot/uEnv.txt`
-    * `exit` (Note: Very important that you run this command to prevent messing up your filsystem)
-    * `sudo umount sd_tmp`
-1. Now power off your board
-1. Hold the update button labeled `SD` (the one by itself) to boot off the sdcard.
-1. Restart (RST button) or power up (while still pushing SD button).
+```bash
+mkdir sd_tmp
+sudo mount /dev/mmcblk0p1 sd_tmp
+sudo su
+echo "cmdline=init=/opt/scripts/tools/eMMC/init-eMMC-flasher-v3.sh" >> sd_tmp/boot/uEnv.txt
+exit
+sudo umount sd_tmp
+```
+
+11. Now power off your board
+12. Hold the update button labeled `SD` (the one by itself) to boot off the sdcard.
+13. Restart (RST button) or power up (while still pushing SD button).
 
 Flashing can take some minutes.
 ## Linux/Mac PCs
