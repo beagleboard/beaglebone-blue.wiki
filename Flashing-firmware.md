@@ -1,7 +1,22 @@
-Convert Image to Flasher Image
+## Overview
+Most Beaglebones have a built in 4 GB SD card known as a eMMC (embedded MMC). When the boards are made the eMMC is "flashed" with some version of the Beaglebone OS that is usually outdated. Therefore, whenever receiving the Beaglebone it is recommend that you update the eMMC with the last version of the Beaglebone OS or a specific version of it if someone tells you otherwise.
+
+### Steps Overview
+1. Burn the image you want to flash onto a micro sd card using the Etcher utility.
+1. Boot the Beaglebone like normal and place the micro sd card into the board once booted.
+1. Update the micro sd card image so its in "flashing" mode.
+1. Insert micro sd card, remove power from the Beaglebone, hold sd card select button, power up board
+1. Let the board flash
+
+## Required Items
+1. Micro sd card. 4 GB minimum
+1. Micro sd card reader or a built in sd card reader for your PC
+1. Beaglebone image you want to flash.
+1. [Etcher utility](https://etcher.io/) for your PC's OS.
 
 ## Windows PCs
-1. Make sure you already burned the image you want on the micro sd card. 
+1. Download the [Beaglebone OS](https://beagleboard.org/latest-images) image you want to use.
+1. Use the [Etcher utility](https://etcher.io/) to burn the Beaglebone image you want to use on the micro sd card you plan on using.
 1. Make sure you don't have the micro sd card plugged into your board.
 1. Boot the board
 1. Connect to the board via serial or ssh so that your on the command prompt.
@@ -23,8 +38,8 @@ Convert Image to Flasher Image
 
 Flashing can take some minutes.
 ## Linux/Mac PCs
-1. Make sure you already burned the image you want on the micro sd card. 
-1. Using a sd card reader, plug your micro sd card into the reader and connect the sd card reader to your computer.
+1. Download the [Beaglebone OS](https://beagleboard.org/latest-images) image you want to use.
+1. Use the [Etcher utility](https://etcher.io/) to burn the Beaglebone image you want to use on the micro sd card you plan on using.
 1. On the SD card edit the file `/boot/uEnv.txt` in order for the SD card contents to be flashed onto the firmware eMMC. (Otherwise the BBBL will do no more than boot the SD image.)
 Uncomment the line containing `init-eMMC-flasher-v<number>.sh` either manually or using these commands substituting `X` with what your SD card shows in `/dev/`:
     * `sudo mount /dev/emmcblkXp1 /mnt`
