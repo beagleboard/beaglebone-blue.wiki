@@ -62,5 +62,8 @@ The [https://github.com/StrawsonDesign/Robotics_Cape_Installer libroboticscape s
 
 You can find some more at https://beagleboard.org/pru
 
+===Are there available mechanical models?===
+A community contributed model is available at https://grabcad.com/library/beaglebone-blue-1
+
 ===What is the operating temperature range?===
 `0..70` due to processor, else `-20..70`
