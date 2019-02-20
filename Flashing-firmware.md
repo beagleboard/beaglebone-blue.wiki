@@ -59,8 +59,8 @@ Flashing can take some minutes.
 
 ## How to tell if it is flashing?
 
-At first a blue heartbeat is shown indicating the image is booted. On flash procedure start the blue user LEDs light up in a cylon pattern (back and forth).
+At first a blue heartbeat is shown indicating the image is booted. On flash procedure start, the blue user LEDs light up in a "larson scanner" or "cylon" pattern (back and forth). 
 
-When finished either all blue LEDs are on or the board is already switched off.
+When finished, either all blue LEDs are on or the board is already switched off.
 
 If the LEDs are on for a long time then it may indicate failure e.g. wrong image. Can be verified if boot fails, i.e. board turns off again shortly after power up.
