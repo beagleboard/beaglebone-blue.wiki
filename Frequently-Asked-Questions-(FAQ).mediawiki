@@ -71,6 +71,6 @@ A community contributed model is available at https://grabcad.com/library/beagle
 `0..70` due to processor, else `-20..70`
 
 ===What is the DC motor drive strength?===
-This is dictated by the 2 cell LiPo battery input, the [TB6612FNG motor drivers](http://www.pololu.com/file/0J86/TB6612FNG.pdf) and the [JST-ZH connectors](http://www.jst-mfg.com/product/detail_e.php?series=287)
+This is dictated by the 2 cell LiPo battery input, the [TB6612FNG motor drivers http://www.pololu.com/file/0J86/TB6612FNG.pdf] and the [JST-ZH connectors http://www.jst-mfg.com/product/detail_e.php?series=287]
 * Voltage: 6V-8.4V (typical)
 * Current: 1A (maximum for connectors) / 1.2A (maximum average from drivers) / 3.2A (peak from drivers) per channel
