@@ -11,6 +11,8 @@ Use http://etcher.io for writing that image to a 4GB or larger microSD card.
 
 Power-up your BeagleBone Blue with the newly created microSD card to run this firmware image.
 
+
+
 ===What is the name of the access point SSID and password default on BeagleBone Blue?===
 SSID: BeagleBone-<em>XXXX</em> where <em>XXXX</em> is based upon the board's assigned unique hardware address <br>
 Password: <em>BeagleBone</em>
@@ -40,6 +42,9 @@ Programming in C: http://www.strawsondesign.com/#!manual-install
 Programming in Python: https://github.com/mcdeoliveira/rcpy
 
 Programming in Simulink: https://www.mathworks.com/hardware-support/beaglebone-blue.html
+
+===My Beaglebone Blue fails to run successful tests===
+You've tried to run rc_test_drivers to ensure your board is working for DOA warranty tests, but it errors. You should first look to fixing your bootloader as described http://strawsondesign.com/docs/librobotcontrol/installation.html#installation_s5
 
 ===I'm running an image off of a microSD card. How do I write it to the on-board eMMC flash?===
 Refer to the "Flashing Firmware" page: https://github.com/beagleboard/beaglebone-blue/wiki/Flashing-firmware
