@@ -30,8 +30,6 @@ For an up to date version of this document refer to:
 
 # 2.0 Change History
 
-\Begin{multicols}{2}
-
 ### 2.1 Document Change History
 
 ### 2.2 Board changes
