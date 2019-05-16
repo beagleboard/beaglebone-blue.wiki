@@ -1,4 +1,4 @@
-(BB AI Image)
+(BeagleBone Blue Image)
 
 # THIS DOCUMENT
 
