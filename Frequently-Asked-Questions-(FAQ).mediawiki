@@ -56,6 +56,8 @@ It is possible you are running an old bootloader off of the eMMC. While power is
 
 Verify the running image using [https://github.com/RobertCNelson/boot-scripts/blob/master/tools/version.sh version.sh] via: <pre>sudo /opt/scripts/tools/version.sh</pre>
 
+The version.sh output will tell you which version of bootloader is on the eMMC or microSD. Future versions of version.sh might further inform you [https://github.com/RobertCNelson/boot-scripts/issues/93 if the SD button was properly asserted on power-up].
+
 One you’ve booted the latest image, you can update the bootloader on the eMMC using [https://github.com/RobertCNelson/boot-scripts/blob/master/tools/developers/update_bootloader.sh /opt/scripts/tools/developers/update_bootloader.sh]. Better yet, read the [https://github.com/beagleboard/beaglebone-blue/wiki/Frequently-Asked-Questions-%28FAQ%29#Im_running_an_image_off_of_a_microSD_card_How_do_I_write_it_to_the_onboard_eMMC_flash above FAQ] on flashing firmware. 
 
 ===I've got my on-board eMMC flash configured in a nice way. How do I copy that to other BeagleBone Blue boards?===
