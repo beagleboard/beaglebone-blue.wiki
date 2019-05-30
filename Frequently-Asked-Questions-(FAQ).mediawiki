@@ -51,6 +51,11 @@ Refer to the "Flashing Firmware" page: https://github.com/beagleboard/beaglebone
 
 Meanwhile, as root, run the /opt/scripts/tools/eMMC/bbb-eMMC-flasher-eewiki-ext4.sh script which will create a copy of the system in your microSD to a new single ext4 partition on the on-board eMMC.
 
+===I’ve written the latest image to a uSD card, but some features aren’t working. How do I make it run properly?===
+It is possible you are running an old bootloader off of the eMMC. While power is completely off, hold the SD button (close to the servo headers) while applying power. You can release the button as soon the power LED comes on. This will make sure the bootloader is loaded from microSD and not eMMC. 
+
+One you’ve booted the latest image, you can update the bootloader on the eMMC using /opt/scripts/tools/developers/update_bootloader.sh. Better yet, read the above FAQ on flashing firmware. 
+
 ===I've got my on-board eMMC flash configured in a nice way. How do I copy that to other BeagleBone Blue boards?===
 As root, run the /opt/scripts/tools/eMMC/beaglebone-black-make-microSD-flasher-from-eMMC.sh script with a blank 4GB or larger microSD card installed and wait for the script to complete execution.
 
