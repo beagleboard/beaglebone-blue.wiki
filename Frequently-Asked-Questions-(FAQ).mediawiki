@@ -54,7 +54,7 @@ Meanwhile, as root, run the /opt/scripts/tools/eMMC/bbb-eMMC-flasher-eewiki-ext4
 ===I’ve written the latest image to a uSD card, but some features aren’t working. How do I make it run properly?===
 It is possible you are running an old bootloader off of the eMMC. While power is completely off, hold the SD button (close to the servo headers) while applying power. You can release the button as soon the power LED comes on. This will make sure the bootloader is loaded from microSD and not eMMC.
 
-Verify the running image using <pre>sudo [https://github.com/RobertCNelson/boot-scripts/blob/master/tools/version.sh /opt/scripts/tools/version.sh]</pre>
+Verify the running image using [https://github.com/RobertCNelson/boot-scripts/blob/master/tools/version.sh version.sh] via: <pre>sudo /opt/scripts/tools/version.sh</pre>
 
 One you’ve booted the latest image, you can update the bootloader on the eMMC using [https://github.com/RobertCNelson/boot-scripts/blob/master/tools/developers/update_bootloader.sh /opt/scripts/tools/developers/update_bootloader.sh]. Better yet, read the [https://github.com/beagleboard/beaglebone-blue/wiki/Frequently-Asked-Questions-%28FAQ%29#Im_running_an_image_off_of_a_microSD_card_How_do_I_write_it_to_the_onboard_eMMC_flash above FAQ] on flashing firmware. 
 
