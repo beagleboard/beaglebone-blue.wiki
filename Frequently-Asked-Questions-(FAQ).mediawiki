@@ -57,7 +57,7 @@ It is possible you are running an old bootloader off of the eMMC. While power is
 One you’ve booted the latest image, you can update the bootloader on the eMMC using [https://github.com/RobertCNelson/boot-scripts/blob/master/tools/developers/update_bootloader.sh /opt/scripts/tools/developers/update_bootloader.sh]. Better yet, read the [https://github.com/beagleboard/beaglebone-blue/wiki/Frequently-Asked-Questions-%28FAQ%29#Im_running_an_image_off_of_a_microSD_card_How_do_I_write_it_to_the_onboard_eMMC_flash above FAQ] on flashing firmware. 
 
 ===I've got my on-board eMMC flash configured in a nice way. How do I copy that to other BeagleBone Blue boards?===
-As root, run the /opt/scripts/tools/eMMC/beaglebone-black-make-microSD-flasher-from-eMMC.sh script with a blank 4GB or larger microSD card installed and wait for the script to complete execution.
+As root, run the [https://github.com/RobertCNelson/boot-scripts/blob/master/tools/eMMC/beaglebone-black-make-microSD-flasher-from-eMMC.sh /opt/scripts/tools/eMMC/beaglebone-black-make-microSD-flasher-from-eMMC.sh] script with a blank 4GB or larger microSD card installed and wait for the script to complete execution.
 
 Remove the microSD card.
 
