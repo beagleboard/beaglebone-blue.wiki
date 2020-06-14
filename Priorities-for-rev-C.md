@@ -9,7 +9,9 @@
 * Move up to 3S LiPo battery and 12V motors
 * Add support for quad BLDC (4 extra half-bridges)
 * Add support for steppers (yet again 4 extra half-bridges)
+* Add BeagleConnect-compatible subG wireless
 * Add Pi-compatible CSI connector for camera
+* Add 5GHz WiFi
 
 # Issues to review
 * https://github.com/beagleboard/beaglebone-blue/issues?q=is%3Aissue+is%3Aopen+label%3Afix-in-rev-b
