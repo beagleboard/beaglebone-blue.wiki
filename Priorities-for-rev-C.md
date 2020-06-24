@@ -14,6 +14,7 @@
 * Add Pi-compatible CSI connector for camera
 * Add 5GHz WiFi
 * Add PCIe as alt-mode to USB type-C
+* Add RS-485
 
 # Issues to review
 * https://github.com/beagleboard/beaglebone-blue/issues?q=is%3Aissue+is%3Aopen+label%3Afix-in-rev-b
