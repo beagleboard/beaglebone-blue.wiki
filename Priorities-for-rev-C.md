@@ -23,6 +23,7 @@
 
 ## Brushed DC
 * [DFRobot FIT0441](https://www.digikey.com/product-detail/en/dfrobot/FIT0441/1738-1157-ND/6588579?utm_adgroup=Motors%20-%20AC,%20DC&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Product_Motors,%20Solenoids,%20Driver%20Boards/Modules&utm_term=&utm_content=Motors%20-%20AC,%20DC&gclid=CjwKCAjw26H3BRB2EiwAy32zhVs5Yf-JZ6fIOZlI79NlxhSv1wkXs-ZDEyYi8ZD7XIP9H9fyWHnxQxoCAmEQAvD_BwE)
+* [Geartisan 12V DC](https://smile.amazon.com/Greartisan-Electric-Reduction-Eccentric-Diameter/dp/B072R5QSRG)
 
 ## 3 phase (BLDC, 3 phase stepper, etc.)
 * [Moon NEMA 17 3 phase stepper](https://www.moonsindustries.com/series/nema-17-smooth-hybrid-stepper-motors-b020302)
