@@ -14,6 +14,7 @@
 * Add 5GHz WiFi
 * Add PCIe as alt-mode to USB type-C
 * Add RS-485
+* Switch to push-pull microSD card cage
 
 # Features suitable to remove
 * Bluetooth (not commonly used, whereas BLE and SubG can be more useful)
