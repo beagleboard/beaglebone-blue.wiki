@@ -15,6 +15,9 @@
 * Add PCIe as alt-mode to USB type-C
 * Add RS-485
 * Switch to push-pull microSD card cage
+* Use gold plated pins
+* Power motors when running on USB type-C
+* 
 
 # Features suitable to remove
 * Bluetooth (not commonly used, whereas BLE and SubG can be more useful)
