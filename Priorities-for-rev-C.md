@@ -22,9 +22,11 @@
 # Example motors to drive
 
 ## Brushed DC
+* [DFRobot FIT0441](https://www.digikey.com/product-detail/en/dfrobot/FIT0441/1738-1157-ND/6588579?utm_adgroup=Motors%20-%20AC,%20DC&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Product_Motors,%20Solenoids,%20Driver%20Boards/Modules&utm_term=&utm_content=Motors%20-%20AC,%20DC&gclid=CjwKCAjw26H3BRB2EiwAy32zhVs5Yf-JZ6fIOZlI79NlxhSv1wkXs-ZDEyYi8ZD7XIP9H9fyWHnxQxoCAmEQAvD_BwE)
 
 ## 3 phase (BLDC, 3 phase stepper, etc.)
-* https://www.moonsindustries.com/series/nema-17-smooth-hybrid-stepper-motors-b020302
+* [Moon NEMA 17 3 phase stepper](https://www.moonsindustries.com/series/nema-17-smooth-hybrid-stepper-motors-b020302)
+* [XXD A2212 KV1000 BLDC](https://usa.banggood.com/Wholesale-XXD-A2212-KV1000-Brushless-Motor-H363-For-RC-Airplane-Quadcopter-p-57432.html?cur_warehouse=CN)
 
 # Issues to review
 * https://github.com/beagleboard/beaglebone-blue/issues?q=is%3Aissue+is%3Aopen+label%3Afix-in-rev-b
