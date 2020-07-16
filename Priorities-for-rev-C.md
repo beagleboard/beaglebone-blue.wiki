@@ -26,6 +26,7 @@
 
 ## 3 phase (BLDC, 3 phase stepper, etc.)
 * [Moon NEMA 17 3 phase stepper](https://www.moonsindustries.com/series/nema-17-smooth-hybrid-stepper-motors-b020302)
+* [Primopal NEMA 17 3 phase stepper](http://www.primopal.com/web/Product4_GoodsID_25.html)
 * [XXD A2212 KV1000 BLDC](https://usa.banggood.com/Wholesale-XXD-A2212-KV1000-Brushless-Motor-H363-For-RC-Airplane-Quadcopter-p-57432.html?cur_warehouse=CN)
 * [OMC NEMA 23 3 phase stepper](https://www.omc-stepperonline.com/3-phase-stepper-motor/p-series-nema-23-1-2deg-3-phase-stepper-motor-5-5a-1nm-141-64oz-in.html)
 
