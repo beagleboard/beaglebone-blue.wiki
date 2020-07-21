@@ -35,6 +35,12 @@
 * [XXD A2212 KV1000 BLDC](https://usa.banggood.com/Wholesale-XXD-A2212-KV1000-Brushless-Motor-H363-For-RC-Airplane-Quadcopter-p-57432.html?cur_warehouse=CN)
 * [OMC NEMA 23 3 phase stepper](https://www.omc-stepperonline.com/3-phase-stepper-motor/p-series-nema-23-1-2deg-3-phase-stepper-motor-5-5a-1nm-141-64oz-in.html)
 
+## Proposed motor drive circuit
+* Reference design: https://www.ti.com/tool/TIDA-01516
+* Gate driver, shunt amp: https://www.ti.com/product/DRV8323
+* FET pairs (1/2 H-bridge): https://www.ti.com/product/CSD87353Q5D
+* Temperature sensor: https://www.ti.com/product/LM95071
+
 # Issues to review
 * https://github.com/beagleboard/beaglebone-blue/issues?q=is%3Aissue+is%3Aopen+label%3Afix-in-rev-b
 * https://github.com/beagleboard/beaglebone-blue/issues?q=is%3Aissue+is%3Aopen+label%3Afix-in-rev-c
