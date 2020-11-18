@@ -1,6 +1,6 @@
 # Priorities
 * Update to dual-A53 processor
-* Protect serial ports and others that could drive inputs while power is off
+* Protect serial ports, QEP and others that could drive inputs while power is off (at least 5V tolerance)
 * Switch USB type-microB to USB type-C
 * Add 5Gbps (SS) to USB type-C
 * Add mux to support USB type-C host mode (cable flip support)
@@ -10,6 +10,7 @@
 * Move up to 3S LiPo battery and 12V motors
 * Add support for quad 3-phase motors
 * Add BeagleConnect-compatible subG wireless
+* Add +/- 12V support on ADC
 * Add Pi-compatible CSI connector for camera
 * Add 5GHz WiFi
 * Add PCIe as alt-mode to USB type-C
@@ -17,7 +18,7 @@
 * Switch to push-pull microSD card cage
 * Use gold plated pins
 * Power motors when running on USB type-C
-* 
+* TODO: Consider 28V 3-phase motors
 
 # Features suitable to remove
 * Bluetooth (not commonly used, whereas BLE and SubG can be more useful)
