@@ -49,3 +49,45 @@
 # Integrate feedback from
 * TAMU - https://mxet.github.io/SCUTTLE/ - https://docs.google.com/document/d/1LxO_4hpFQ1i4Vw9NmBai6ByAXrzt0i4g4wozqWoz0x4/edit?usp=sharing
 * GT - https://fis.gatech.edu/multisensor-kit-mechanical-assembly/
+
+## GT
+Blue GT feedback
+* 24V DC input option in cabinets
+* 24V/12V/5V DC output helpful for sensors
+* 4-20mA loop (definitely!)
+* ADC (big bottleneck) (brings to NI DAQ level)
+    * -12V to 12V
+    * Current measurement (currently rectifying)
+    * 12/14-bit is good enough as is SAR max
+    * 7/8 channels is good enough
+    * Flexible software configuration ideal
+    * How much tolerance? (not seen as much more than 12V)
+* Enclosure is important
+* Look at Automation Direct Productivity Open
+* Look at ncd.io
+    * Nice to have a block without doing extra jump
+    * Wired version would be more determinisitc
+        * OPC-UA, etc. when is time 0?
+* 5GHz WiFi
+    * Better stock WiFi antennas
+        * Pi has better?
+        * USB dongle did better
+    * Better WiFi config
+* Better PRU support
+    * High-school/undergrad-level
+    * Example code and interpreters
+* Better support on image management
+    * eMMC to microSD
+    * Need to advertise it!
+* Better community on-boarding
+* Build on PRU and ADC advantages over Pi
+
+IoT workshop in November
+
+Review the GT cape
+
+Linear position sensor cape just done
+
+
+Thoughts on ribbon cables?
+
