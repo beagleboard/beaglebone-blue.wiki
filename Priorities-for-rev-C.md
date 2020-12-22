@@ -19,6 +19,8 @@
 * Use gold plated pins
 * Power motors when running on USB type-C
 * TODO: Consider 28V 3-phase motors
+* Switch some connectors to Click Shuttle ribbon header
+* Support I3C
 
 # Features suitable to remove
 * Bluetooth (not commonly used, whereas BLE and SubG can be more useful)
