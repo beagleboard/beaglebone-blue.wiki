@@ -21,6 +21,8 @@
 * TODO: Consider 28V 3-phase motors
 * Switch some connectors to Click Shuttle ribbon header
 * Support I3C
+* Support FD-CAN
+* Switch to Atheros9K for WiFi
 
 # Features suitable to remove
 * Bluetooth (not commonly used, whereas BLE and SubG can be more useful)
