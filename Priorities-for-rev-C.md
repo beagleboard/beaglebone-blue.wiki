@@ -22,7 +22,7 @@
 * Switch some connectors to Click Shuttle ribbon header
 * Support I3C
 * Support FD-CAN
-* Switch to Atheros9K for WiFi
+* ~Switch to Atheros9K for WiFi~ Consider going with WiLink8 discrete and 5GHz
 
 # Features suitable to remove
 * Bluetooth (not commonly used, whereas BLE and SubG can be more useful)
