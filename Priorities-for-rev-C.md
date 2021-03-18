@@ -23,6 +23,11 @@
 * Support I3C
 * Support FD-CAN
 * ~Switch to Atheros9K for WiFi~ Consider going with WiLink8 discrete and 5GHz
+* On-board audio codec
+
+# Wishlist
+* PoE expansion
+* MIDI expansion
 
 # Features suitable to remove
 * Bluetooth (not commonly used, whereas BLE and SubG can be more useful)
