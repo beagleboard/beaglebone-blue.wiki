@@ -28,6 +28,7 @@
 # Wishlist
 * PoE expansion
 * MIDI expansion
+* Multi-channel audio expansion
 
 # Features suitable to remove
 * Bluetooth (not commonly used, whereas BLE and SubG can be more useful)
