@@ -47,9 +47,10 @@
 * [OMC NEMA 23 3 phase stepper](https://www.omc-stepperonline.com/3-phase-stepper-motor/p-series-nema-23-1-2deg-3-phase-stepper-motor-5-5a-1nm-141-64oz-in.html)
 
 ## Proposed motor drive circuit
-* Reference design: https://www.ti.com/tool/TIDA-01516
-* Gate driver, shunt amp: https://www.ti.com/product/DRV8323
-* FET pairs (1/2 H-bridge): https://www.ti.com/product/CSD87353Q5D
+* Driver: https://www.ti.com/product/DRV8316
+* ~~Reference design: https://www.ti.com/tool/TIDA-01516~~
+* ~~Gate driver, shunt amp: https://www.ti.com/product/DRV8323~~
+* ~~FET pairs (1/2 H-bridge): https://www.ti.com/product/CSD87353Q5D~~
 * Temperature sensor: https://www.ti.com/product/LM95071
 
 # Issues to review
