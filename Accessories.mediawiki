@@ -64,6 +64,8 @@ standard
 6V, typically geared
 * [https://www.sparkfun.com/products/13302 SparkFun Hobby Gearmotor - 200 RPM (Pair)]
 * [https://www.sparkfun.com/products/11696 SparkFun Hobby Motor - Gear]
+= Encoders =
+* [https://www.cuidevices.com/product/motion/rotary-encoders/incremental/modular/amt10e-series/ CUI Devices 120-5120 PPR 3.1V Rotary Incremental Encoder]
 = Radio remotes =
 * [https://hobbyking.com/en_us/orangerx-r110x-dsmx-dsm2-compatible-satellite-receiver.html Hobby King OrangeRX satellite receiver]
 * [https://www.spektrumrc.com/Products/Default.aspx?ProdID=SPM9545 Spektrum DSM2 Remote Receiver]
